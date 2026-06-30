@@ -44,11 +44,6 @@ if not check_password():
 # Dashboard title
 # -----------------------------
 st.title("Somalia Conflict-Related Health Burden Dashboard")
-st.write(
-    "Interactive one-page dashboard showing conflict-related deaths and DALYs in Somalia, "
-    "2006–2023, with uncertainty and forecasted deaths through 2027."
-)
-
 # -----------------------------
 # Load data
 # -----------------------------
